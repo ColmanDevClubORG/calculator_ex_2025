@@ -10,37 +10,50 @@
 
 <body>
   <div class="calculator">
-    <div class="display">&nbsp;</div>
+    <div class="display">
+      <div class="minor-display">-</div>
+      <div class="main-display">0</div>
+    </div>
     <div class="buttons">
-      <div class="row">
-        <button class="number" id="number-7">7</button>
-        <button class="number" id="number-8">8</button>
-        <button class="number" id="number-9">9</button>
+      <div class="basic-buttons">
+        <div class="row">
+          <button class="number" id="number-7">7</button>
+          <button class="number" id="number-8">8</button>
+          <button class="number" id="number-9">9</button>
+        </div>
+        <div class="row">
+          <button class="number" id="number-4">4</button>
+          <button class="number" id="number-5">5</button>
+          <button class="number" id="number-6">6</button>
+        </div>
+        <div class="row">
+          <button class="number" id="number-1">1</button>
+          <button class="number" id="number-2">2</button>
+          <button class="number" id="number-3">3</button>
+        </div>
+        <div class="row last-row">
+          <button id="clear">C</button>
+          <button class="number" id="number-0">0</button>
+          <button id="equal">=</button>
+        </div>
       </div>
-      <div class="row">
-        <button class="number" id="number-4">4</button>
-        <button class="number" id="number-5">5</button>
-        <button class="number" id="number-6">6</button>
+      <div class="operations-buttons-column" id="operations-column-1">
+        <button class="operation" id="plus">+</button>
+        <button class="operation" id="minus">-</button>
+        <button class="operation" id="multiply">*</button>
+        <button class="operation" id="divide">/</button>
       </div>
-      <div class="row">
-        <button class="number" id="number-1">1</button>
-        <button class="number" id="number-2">2</button>
-        <button class="number" id="number-3">3</button>
-      </div>
-      <div class="row operations">
-        <!-- <button id="add">+</button>
-        <button id="subtract">-</button>
-        <button id="multiply">*</button>
-        <button id="divide">/</button> -->
-      </div>
-      <div class="row last-row">
-        <button id="clear">C</button>
-        <button class="number" id="number-0">0</button>
-        <button id="equal">=</button>
+      <div class="operations-buttons-column" id="operations-column-2">
+        <button class="operation" id="power">^</button>
+        <button class="operation" id="square">√</button>
+        <button class="operation" id="factorial">!</button>
+        <button class="number" id="delete">del</button>
       </div>
     </div>
   </div>
   <script src="script.js"></script>
+
+  <script src="scripts.js"></script>
 </body>
 
 </html>
