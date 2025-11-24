@@ -4,6 +4,9 @@ const numberButtons = document.querySelectorAll('.number');
 const operationButtons = document.querySelectorAll('.operation');
 const calculateButton = document.querySelector('#equal');
 const clearButton = document.querySelector('#clear');
+const duck = document.querySelector(".dancing-duck");
+const vegitaWrapper = document.querySelector(".vegita-wrapper");
+const body = document.body;
 
 let result = 0;
 let arg = 0;
@@ -13,10 +16,23 @@ let isOperationActive = false;
 function updateResult() {
     mainDisplay.textContent = result;
     minorDisplay.textContent = '-';
-}
+    if (result > 9000) {
+        vegitaWrapper.style.display = 'flex';
+    } else {
+        vegitaWrapper.style.display = 'none';
+    }
+    if (result == 69) {
+        mainDisplay.textContent = "NICE";
+    }
+    if (result == 42) {
+        body.style.backgroundColor = "green";
+    } else {
+        body.style.backgroundColor = "var(--bg-color)";
+    }
+};
 function updateArg() {
     mainDisplay.textContent = operation + arg;
-}
+};
 
 numberButtons.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -148,3 +164,26 @@ function factorial(num1) {
     }
     return num1;
 }
+
+// duck animation
+let duckMaxRightGap = 20;
+function setRightBorder() {
+    return window.innerWidth - duckMaxRightGap - duck.offsetWidth;
+};
+let duckX = 20;
+let duckSpeed = 1;
+let duckDirectionRight = 1;
+const duckMaxLeft = 20;
+let duckMaxRight;
+
+function animate() {
+    duckMaxRight = setRightBorder();
+    duckX += duckDirectionRight * duckSpeed;
+    duck.style.left = duckX + "px";
+    if (duckX < duckMaxLeft || duckX > duckMaxRight) {
+        duckDirectionRight *= -1;
+    }
+    requestAnimationFrame(animate);
+}
+
+animate();
