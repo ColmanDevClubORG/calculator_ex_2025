@@ -23,6 +23,7 @@ body {
     align-items: center;
     min-height: 100vh;
     background-color: var(--bg-color);
+    transition: background-color 0.5s ease;
 }
 
 .calculator {
@@ -30,24 +31,41 @@ body {
     padding: 20px;
     border-radius: 20px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    width: 320px;
+    width: 290px;
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
 .display {
-    background-color: var(--display-bg);
-    color: var(--display-color);
-    font-size: 2.5rem;
-    padding: 20px;
-    border-radius: 10px;
+    border-radius: 20px;
     text-align: right;
     margin-bottom: 10px;
     overflow-x: auto;
+    text-align: start;
+}
+
+.minor-display {
+    padding-left: 10px;
+    padding-top: 10px;
+    background-color: var(--display-bg);
+    color: orangered;
+}
+
+.main-display {
+    padding: 10px;
+    background-color: var(--display-bg);
+    color: var(--display-color);
+    font-size: 2.5rem;
 }
 
 .buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.basic-buttons {
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -58,6 +76,13 @@ body {
     gap: 10px;
     justify-content: space-between;
 }
+
+.operations-buttons-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
 
 button {
     flex: 1;
@@ -106,3 +131,26 @@ button:active {
     background-color: var(--btn-bg);
     color: var(--text-color);
 }
+
+#delete {
+    background-color: orangered;
+    color: white;
+    font-size: 0.75rem;
+}
+
+.dancing-duck {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: -1;
+}
+
+.vegita-wrapper {
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    position: absolute;
+    width: 30vw;
+    left: 10px;
+    z-index: -2;
+};
