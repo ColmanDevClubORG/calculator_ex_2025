@@ -148,7 +148,7 @@ function powerOperation(num1, num2) {
 //floored down squere root
 function squreRootOperation(num) {
     let root = 1;
-    while ((root+1) * (root+1) < num) {
+    while ((root+1) * (root+1) <= num) {
         root++;
     }
     return root;
