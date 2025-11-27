@@ -40,13 +40,12 @@ body {
     background-color: var(--display-bg);
     color: var(--display-color);
     font-size: 2.5rem;
-    padding: 20px;
+    padding: 40px;
     border-radius: 10px;
-    text-align: right;
+    text-align: left;
     margin-bottom: 10px;
     overflow-x: auto;
 }
-
 .buttons {
     display: flex;
     flex-direction: column;
@@ -81,7 +80,6 @@ button:active {
     transform: translateY(0);
 }
 
-/* Operations Row Styling */
 .operations button {
     background-color: var(--op-bg);
     color: var(--op-color);
@@ -92,14 +90,13 @@ button:active {
     filter: brightness(110%);
 }
 
-/* Last Row Styling */
 .last-row button {
-    background-color: #10b981; /* Green for equals/action */
+    background-color: #10b981;
     color: white;
 }
 
 .last-row button:first-child {
-    background-color: #ef4444; /* Red for Clear */
+    background-color: #ef4444; 
 }
 
 .last-row button:nth-child(2) {
