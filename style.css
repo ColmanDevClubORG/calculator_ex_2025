@@ -45,6 +45,7 @@ body {
     text-align: right;
     margin-bottom: 10px;
     overflow-x: auto;
+    height: 95px;
 }
 
 .buttons {
