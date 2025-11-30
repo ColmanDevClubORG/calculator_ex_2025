@@ -1,5 +1,6 @@
 const display = document.querySelector(".display");
 let reset = true;
+
 const calculate = () => {
     let result = 0;
     fulleq = display.textContent;
