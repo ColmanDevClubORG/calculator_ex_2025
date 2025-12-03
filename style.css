@@ -8,6 +8,8 @@
     --display-bg: #1f2937;
     --display-color: #ffffff;
     --text-color: #111827;
+     --success-bg: #10b981;
+    --danger-bg: #ef4444;
 }
 
 * {
@@ -91,12 +93,12 @@ button:active {
 }
 
 .last-row button {
-    background-color: #10b981;
-    color: white;
+ background-color: var(--success-bg);
+     color: var(--op-color);
 }
 
 .last-row button:first-child {
-    background-color: #ef4444; 
+    background-color: var(--danger-bg); 
 }
 
 .last-row button:nth-child(2) {
