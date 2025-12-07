@@ -82,7 +82,6 @@ button:active {
     transform: translateY(0);
 }
 
-/* Operations Row Styling */
 .operations button {
     background-color: var(--op-bg);
     color: var(--op-color);
@@ -93,14 +92,13 @@ button:active {
     filter: brightness(110%);
 }
 
-/* Last Row Styling */
 .last-row button {
-    background-color: #10b981; /* Green for equals/action */
+    background-color: #10b981;
     color: white;
 }
 
 .last-row button:first-child {
-    background-color: #ef4444; /* Red for Clear */
+    background-color: #ef4444; 
 }
 
 .last-row button:nth-child(2) {
