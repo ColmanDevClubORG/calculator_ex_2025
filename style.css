@@ -36,15 +36,29 @@ body {
     gap: 15px;
 }
 
-.display {
+.display-container {
     background-color: var(--display-bg);
-    color: var(--display-color);
-    font-size: 2.5rem;
     padding: 20px;
     border-radius: 10px;
     text-align: right;
     margin-bottom: 10px;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.history {
+    color: #9ca3af;
+    font-size: 1.2rem;
+    min-height: 1.5rem;
+}
+
+.current-display {
+    color: var(--display-color);
+    font-size: 2.5rem;
     overflow-x: auto;
+    min-height: 3rem;
 }
 
 .buttons {
