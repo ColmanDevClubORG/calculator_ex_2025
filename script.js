@@ -13,14 +13,12 @@ let display = document.querySelector('.display');
 let equal = document.querySelector('#equal');
 let clear = document.querySelector('#clear');
 
-// --- פונקציה לטיפול בלחיצה על מספרים (החלק שהיה חסר) ---
 function numberListener(buttons) {
     buttons.forEach((btn) => {
         btn.addEventListener('click', function(e) {
             const val = e.target.textContent;
 
             if (operator === null) {
-                // הזנת המספר הראשון (x)
                 if (x === null) {
                     x = val;
                 } else {
@@ -28,7 +26,6 @@ function numberListener(buttons) {
                 }
                 display.textContent = x;
             } else {
-                // הזנת המספר השני (y)
                 if (y === null) {
                     y = val;
                 } else {
@@ -40,10 +37,8 @@ function numberListener(buttons) {
     });
 }
 
-// הפעלת הפונקציה על כפתורי המספרים
 numberListener(numbers);
 
-// --- מאזינים לאופרטורים ---
 plus.addEventListener('click', function() {
     operator = '+';
 });
@@ -57,15 +52,12 @@ div.addEventListener('click', function() {
     operator = '/';
 });
 
-// --- כפתור שווה ---
 equal.addEventListener('click', function() {
-    // אם לא הוזנו מספרים, לא עושים כלום
     if (x === null || y === null) return;
 
     const numX = Number(x);
     const numY = Number(y);
 
-    // טיפול בחלוקה ב-0
     if (operator === '/' && numY === 0) {
         display.textContent = 'error';
         resetCalculator(); // איפוס המשתנים
@@ -84,19 +76,16 @@ equal.addEventListener('click', function() {
 
     display.textContent = result;
 
-    // הכנה להמשך חישוב
     x = String(result);
     y = null;
     operator = null;
 });
 
-// --- כפתור ניקוי (Clear) ---
 clear.addEventListener('click', function() {
     display.textContent = 0;
     resetCalculator();
 });
 
-// פונקציית עזר לאיפוס המשתנים (כדי למנוע חזרות בקוד)
 function resetCalculator() {
     x = null;
     y = null;
